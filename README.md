@@ -5,7 +5,7 @@ Welcome to the repository for my personal developer portfolio! This project is a
 ## ✨ Features
 
 - **Custom Neo-Brutalist Design**: A striking, artisanal aesthetic using sharp borders, bold typography (Fraunces & Work Sans), interactive 3D hover effects, and a warm color palette.
-- **Interactive AI Chatbot**: A custom-built, frontend-powered AI assistant that can answer specific questions about my projects, skills, education, and how to contact me.
+- **Interactive AI Chatbot**: A custom-built, frontend-powered assistant (answers live in `public/chatbot-data.js`, shared by the page and the server) that can answer specific questions about my projects, skills, education, and how to contact me.
 - **Interactive Background**: A lightweight, dynamically animated HTML5 Canvas background that responds to mouse movements.
 - **Fully Responsive**: Carefully optimized for mobile, tablet, and desktop viewing.
 
